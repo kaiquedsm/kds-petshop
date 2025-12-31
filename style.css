@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    font-family: poppins;
+}
+
+div {
+    text-align: center;
+    padding: 50px 0;
+}
+
+p {
+    margin: 0 auto;
+    width: 950px;
+    line-height: 30px;
+    font-size: 18px;
+}
+
+span {
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+
+/* ================= SEÇÃO TOPO ================== */
+
+.topo img {
+    width: 200px;
+}
+
+.topo p {
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.topo a {
+    color: #6b4679;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+/* =============== SEÇÃO PRINCIPAL =============== */
+
+.imagem-banner {
+    width: 900px;
+}
+
+h1 {
+    font-size: 34px;
+    margin: 30px 0 15px 0;
+}
+
+.principal h2 {
+    color: #0ebbff;
+    font-weight: normal;
+    font-size: 24px;
+}
+
+.imagem-animais {
+    width: 300px;
+    margin: 30px 0;
+}
+
+.principal span, .sobre span {
+    color: #0ebbff;
+}
+
+/* =============== SEÇÃO SERVIÇOS ================ */
+
+.servicos {
+    color: #fff;
+    background-color: #c69de3;
+}
+
+.servicos h2, .sobre h2, .contato h2 {
+    margin-bottom: 15px;
+}
+
+.servicos span {
+    color: #6b4679;
+}
+
+ul {
+    width: 450px;
+    text-align: start;
+    margin: 15px auto 0 auto;
+}
+
+ul li {
+    font-size: 18px;
+}
+
+/* ================= SEÇÃO SOBRE ================= */
+
+.sobre h2 {
+    color: #0ebbff;;
+}
+
+.sobre img {
+    width: 250px;
+}
+
+/* ================ SEÇÃO CONTATO ================ */
+
+.contato {
+    color: #fff;
+    background-color: #c69de3;
+}
+
+.contato p {
+    padding: 10px;
+    background-color: #6b4679;
+    margin: 30px auto 15px auto;
+    border-radius: 15px;
+}
